@@ -6,7 +6,8 @@
 // The sealed gate requires entry.txt to be UTF-8 text of 1–140 characters,
 // not only whitespace, so the program counts the line first (by Unicode
 // code point, as the gate does) and refuses to write anything outside it.
-// The output is fully deterministic — same bytes on every run.
+// The output is fully deterministic — same bytes on every run, with no
+// timestamps, randomness, or environment-dependent text in the entry.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
